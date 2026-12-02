@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media only screen and (max-width:500px) and (min-width:0px)
+        {
+            body{background-color: red; font-size:20px ;background-image: conic-gradient(violet 10%,orange 50%,teal 60%); border-radius: 50%; } 
+        }
+        @media only screen and (max-width:700px) and (min-width:501px)
+        {
+            body{background-color: green ; font-size: 40px; background-image: radial-gradient(yellow,blue,pink);border-radius: 50%;}
+        }
+        @media only screen and (max-width:900px) and (min-width:701px)
+        {
+            body{background-color: yellow; font-size: 70px; background-image: linear-gradient(purple,grey,aquamarine);} 
+        }
+        @media only screen and ( min-width:901px)
+        {
+            body{background-color: blanchedalmond; font-size: 90px;}
+        }
+        /* .div{
+            background-image: linear-gradient(red,teal,yellow);
+           
+        } */ 
+    </style>
+</head>
+<body>
+      <picture>
+        <source srcset="exit.jpg" media="(max-width:500px)">
+        <source srcset="nature.jpg" media="(max-width:700px)">
+        <source srcset="flower.jpg " media="(max-width:901px)" >
+        <img src="flower.jpg" alt="flower">
+    </picture>
+    <div>
+        IWT class.
+    </div>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nulla facere consectetur nemo impedit suscipit quidem ipsum unde quos, labore maxime quisquam accusantium explicabo veritatis, aperiam dolorum reiciendis aspernatur esse iure? Repellendus unde est quaerat recusandae sequi non, repellat labore dolor reiciendis assumenda consequatur consectetur? Ipsum perferendis quo recusandae possimus esse magni laboriosam libero dicta fugiat animi, dignissimos et incidunt quis, iusto debitis. Expedita, animi eos excepturi, provident minima molestias dolore id, sunt modi aspernatur debitis sint non hic odio quasi ab possimus recusandae! Rem autem vitae atque. Quas earum eius, laudantium, suscipit unde debitis ducimus maiores nostrum magnam cum sapiente?</p>
+    
+</body>
+</html>

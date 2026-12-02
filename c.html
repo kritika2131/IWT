@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Card</title>
+  <style>
+    /* box-sizing: width and height will INCLUDE padding and border */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f0f0f0;
+      margin: 0;
+      padding: 30px;
+    }
+
+    .card {
+      width: 300px;
+      height: 450px;               /* taller to fit the picture */
+      padding: 20px;
+      margin: 20px auto;
+      border: 3px solid blue;
+      background-color: white;
+    }
+
+    /* PRODUCT PICTURE */
+    .card img {
+      width: 100%;                 /* fills the card's inner width */
+      height: 180px;               /* fixed height */
+      object-fit: cover;           /* crops the photo so it isn't stretched */
+      border: 2px solid lightgray;
+      margin-bottom: 15px;         /* space below the picture */
+    }
+
+    .card h2 {
+      margin: 0 0 10px 0;
+    }
+
+    .card p {
+      margin: 0 0 15px 0;
+    }
+
+    .price {
+      padding: 10px;
+      background-color: lightyellow;
+      border: 1px dashed orange;
+      font-weight: bold;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-top: 15px;
+      background-color: blue;
+      color: white;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+   
+    <img src="headphones.jfif" alt="headphones" width="200" height="200">
+    <h2>Wireless Headphones</h2>
+    <p>Good sound quality and 40 hours of battery life.</p>
+    <div class="price">Price: ₹4,999</div>
+    <button>Buy Now</button>
+  </div>
+
+</body>
+</html>
